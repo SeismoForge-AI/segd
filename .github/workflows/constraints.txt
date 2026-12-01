@@ -1,2 +1,2 @@
-bump-my-version==1.7.0
+bump-my-version==1.8.4
 nox==2026.10.20
